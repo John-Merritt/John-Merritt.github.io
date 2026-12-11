@@ -1,0 +1,65 @@
+{
+  "qualifications": [
+    "Highly developed computer skills; daily use of various IDEs and collaboration tools",
+    "Experience with C++, C, C# (.NET Core), Java, Python, JavaScript, SQL, HTML/CSS",
+    "Proven ability to work independently and as part of a diverse team",
+    "Detail oriented, punctual, and able to multi-task"
+  ],
+  "education": [
+    {
+      "school": "The University of Western Ontario",
+      "location": "London, ON",
+      "degree": "BSc Honors Specialization in Computer Science",
+      "details": [
+        "Dean’s Honor Roll"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Software Developer",
+      "company": "Verna",
+      "location": "Reykjavík, Iceland",
+      "dates": "05/2023 – 01/2025",
+      "details": [
+        "Built scalable microservices and event-driven systems with .NET Core and EF Core",
+        "Developed and integrated APIs for React-based front-end",
+        "Automated CI/CD pipelines, ensuring security and code quality"
+      ]
+    },
+    {
+      "role": "Software Developer",
+      "company": "The Ontario Teachers’ Pension Plan",
+      "location": "Toronto, ON",
+      "dates": "04/2021 – 09/2022",
+      "details": [
+        "Developed full stack web applications using modern technologies",
+        "Created and maintained various microservices using Java Spring framework",
+        "Successfully automated several labor-intensive business processes"
+      ]
+    },
+    {
+      "role": "Software Developer",
+      "company": "The University of Western Ontario",
+      "location": "London, ON",
+      "dates": "09/2019 – 04/2021",
+      "details": [
+        "Created mobile application and back-end API/database",
+        "Developed software for AVR and ARM microcontrollers",
+        "Worked with various peripheral interfaces and network communication protocols"
+      ]
+    },
+    {
+      "role": "Junior Programmer",
+      "company": "Giesecke+Devrient",
+      "location": "Markham, ON",
+      "dates": "06/2019 – 09/2019",
+      "details": [
+        "Worked with IT Manager and Sr. Programmers to automate regression testing",
+        "Evaluated/documented test results and proposed necessary adjustments",
+        "Developed applications using C# and .NET framework",
+        "Created and modified SQL stored procedures"
+      ]
+    }
+  ]
+}

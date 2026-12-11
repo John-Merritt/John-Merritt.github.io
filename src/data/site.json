@@ -1,0 +1,13 @@
+{
+  "name": "John Merritt",
+  "email": "contact@johnmerritt.net",
+  "phone": "883-9740",
+  "linkedin": "https://www.linkedin.com/in/john-merritt/",
+  "website": "https://johnmerritt.net",
+  "projectsEnabled": false,
+  "aboutPhoto": "/images/profile.webp",
+  "about": [
+    "I'm John Merritt, a technology enthusiast with a background in software development. I've been writing software and building things since I was a child, and I'm still curious about what technology can do.",
+    "I've worked in Canada and Iceland, developing software across a range of industries. I'm always interested in new opportunities and experiences, both within and beyond technology."
+  ]
+}
