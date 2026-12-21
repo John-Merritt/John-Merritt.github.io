@@ -10,5 +10,29 @@
       "Education",
       "Driving theory"
     ]
+  },{
+    "id": "thingstodoiniceland",
+    "name": "Things to do in Iceland",
+    "description": "An interactive map and directory of tours and activities across Iceland",
+    "image": "/images/thingstodoiniceland.svg",
+    "url": "https://thingstodoiniceland.net",
+    "tags": [
+      "React",
+      "Travel",
+      "..."
+    ]
   }
+  ,{
+    "id": "wordplay",
+    "name": "Wordplay",
+    "description": "An english vocabulary-building website with games where you can practise custom word lists.",
+    "image": "/images/wordplay.svg",
+    "url": "https://wordplay.johnmerritt.net",
+    "tags": [
+      "...",
+      "...",
+      "..."
+    ]
+  }
+  
 ]
